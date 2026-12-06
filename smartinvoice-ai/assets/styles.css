@@ -1,0 +1,233 @@
+/* SmartInvoice AI - Navy, White & Subtle Blue SaaS Theme */
+
+:root {
+    --navy-950: #0B132B;
+    --navy-900: #0F172A;
+    --navy-800: #1E3A8A;
+    --blue-600: #2563EB;
+    --blue-500: #3B82F6;
+    --blue-100: #DBEAFE;
+    --blue-50: #EFF6FF;
+    --slate-900: #0F172A;
+    --slate-700: #334155;
+    --slate-500: #64748B;
+    --slate-200: #E2E8F0;
+    --slate-100: #F1F5F9;
+    --slate-50: #F8FAFC;
+    --white: #FFFFFF;
+    --green-600: #16A34A;
+    --green-50: #F0FDF4;
+    --amber-600: #D97706;
+    --amber-50: #FFFBEB;
+    --red-600: #DC2626;
+    --red-50: #FEF2F2;
+}
+
+.stApp {
+    background-color: var(--slate-50);
+    color: var(--slate-900);
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0F172A 0%, #172554 100%);
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #E2E8F0;
+}
+
+section[data-testid="stSidebar"] .stButton > button {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 8px;
+    transition: all 0.15s ease;
+}
+
+section[data-testid="stSidebar"] .stButton > button:hover {
+    background-color: rgba(37, 99, 235, 0.45);
+    border-color: #60A5FA;
+}
+
+section[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"] {
+    border-radius: 8px;
+    padding: 0.45rem 0.75rem;
+    margin-bottom: 0.15rem;
+    transition: background-color 0.15s ease;
+}
+
+section[data-testid="stSidebar"] [data-testid="stPageLink-NavLink"]:hover {
+    background-color: rgba(59, 130, 246, 0.22);
+}
+
+/* Brand header inside sidebar */
+.sidebar-brand {
+    padding: 0.5rem 0.25rem 1rem 0.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    margin-bottom: 1rem;
+}
+
+.sidebar-brand-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #FFFFFF !important;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.sidebar-brand-sub {
+    font-size: 0.75rem;
+    color: #93C5FD !important;
+    margin-top: 0.2rem;
+}
+
+/* Page Header */
+.page-header {
+    background: #FFFFFF;
+    border: 1px solid var(--slate-200);
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.page-header-title {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--navy-900);
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.page-header-subtitle {
+    font-size: 0.9rem;
+    color: var(--slate-500);
+    margin-top: 0.25rem;
+    margin-bottom: 0;
+}
+
+/* KPI Cards */
+.kpi-card {
+    background: var(--white);
+    border: 1px solid var(--slate-200);
+    border-radius: 14px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    height: 100%;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(30, 58, 138, 0.08);
+    border-color: #BFDBFE;
+}
+
+.kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--slate-500);
+    margin-bottom: 0.4rem;
+}
+
+.kpi-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--navy-900);
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.kpi-delta {
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-top: 0.45rem;
+}
+
+.kpi-delta.positive { color: var(--green-600); }
+.kpi-delta.warning { color: var(--amber-600); }
+.kpi-delta.danger { color: var(--red-600); }
+.kpi-delta.neutral { color: var(--blue-600); }
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.badge-paid {
+    background-color: var(--green-50);
+    color: var(--green-600);
+    border: 1px solid #BBF7D0;
+}
+
+.badge-unpaid {
+    background-color: var(--blue-50);
+    color: var(--blue-600);
+    border: 1px solid #BFDBFE;
+}
+
+.badge-partial {
+    background-color: var(--amber-50);
+    color: var(--amber-600);
+    border: 1px solid #FDE68A;
+}
+
+.badge-overdue {
+    background-color: var(--red-50);
+    color: var(--red-600);
+    border: 1px solid #FECACA;
+}
+
+.badge-draft {
+    background-color: var(--slate-100);
+    color: var(--slate-700);
+    border: 1px solid var(--slate-200);
+}
+
+/* Section Card */
+.section-card {
+    background: var(--white);
+    border: 1px solid var(--slate-200);
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.stButton > button[kind="primary"] {
+    background-color: var(--navy-800);
+    border-color: var(--navy-800);
+    color: #FFFFFF;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: var(--blue-600);
+    border-color: var(--blue-600);
+}
+
+.stDownloadButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Insight Card */
+.insight-card {
+    background: linear-gradient(135deg, #EFF6FF 0%, #FFFFFF 100%);
+    border: 1px solid #BFDBFE;
+    border-left: 4px solid #1E3A8A;
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.75rem;
+}
