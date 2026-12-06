@@ -128,12 +128,6 @@ Tables are created automatically in SQLite (`data/smartinvoice.db`) on first lau
 
 ## Screenshots
 
-Run `streamlit run app.py` and capture screenshots of the following views for project documentation or reports:
-- `Dashboard` (`app.py`) — KPI overview, monthly/client charts, and recent activity tables
-- `Invoices` & `Create Invoice` — filterable invoice list, line-item builder, and exported PDF preview
-- `Clients` & `Payments` — client billing history and partial payment tracking
-- `Earnings & Analytics` — quarterly/monthly trends, AR aging, and CSV export buttons
-- `AI Financial Assistant` — Q&A chat, natural-language invoice preview, insights, and reminders
 
 ## Running Tests
 
