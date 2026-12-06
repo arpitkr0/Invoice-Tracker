@@ -126,7 +126,7 @@ Tables are created automatically in SQLite (`data/smartinvoice.db`) on first lau
    ```
    You can also trigger this from the Dashboard or Settings page when your workspace is empty.
 
-## Screenshots
+
 
 
 ## Running Tests
