@@ -2,7 +2,7 @@
 
 SmartInvoice AI is an invoice tracking and financial analytics web app built for freelancers and small teams. It combines a SQLite + SQLAlchemy backend for deterministic billing math with Google Gemini for natural-language queries, draft invoice extraction, payment reminders, and monthly summaries.
 
-Indian Rupees (`₹` / `INR`) is set as the default currency, though individual invoices and workspaces can use other currencies.
+Indian Rupees (`₹` / `INR`) is set as  default currency, though individual invoices and workspaces can use other currencies.
 
 ## What it does
 
