@@ -2,7 +2,7 @@
 
 SmartInvoice AI is an invoice tracking and financial analytics web app built for freelancers and small teams. It combines a SQLite + SQLAlchemy backend for deterministic billing math with Google Gemini for natural-language queries, draft invoice extraction, payment reminders, and monthly summaries.
 
-Indian Rupees (`₹` / `INR`) is set as  default currency, though individual invoices and workspaces can use other currencies.
+Indian Rupees (`₹` / `INR`) is set as the default currency, though individual invoices and workspaces can use other currencies.
 
 ## What it does
 
@@ -96,15 +96,19 @@ Tables are created automatically in SQLite (`data/smartinvoice.db`) on first lau
    ```
 
 2. **Install packages**
+
    ```bash
    pip install -r requirements.txt
    ```
 
 3. **Configure environment variables**
+
    ```bash
    cp .env.example .env
    ```
+
    Open `.env` and add your Google Gemini API key:
+
    ```env
    GEMINI_API_KEY=your_gemini_api_key_here
    GEMINI_MODEL=gemini-2.5-flash
@@ -115,19 +119,20 @@ Tables are created automatically in SQLite (`data/smartinvoice.db`) on first lau
    ```
 
 4. **Start the app**
+
    ```bash
    streamlit run app.py
    ```
 
 5. **Optional: seed sample data**
+
    If you want to explore with pre-populated INR clients, invoices, and payments right away:
+
    ```bash
    python -m utils.seed_data
    ```
+
    You can also trigger this from the Dashboard or Settings page when your workspace is empty.
-
-
-
 
 ## Running Tests
 
